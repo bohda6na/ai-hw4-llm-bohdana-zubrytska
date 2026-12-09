@@ -1,0 +1,5 @@
+submission_file,members,val_acc,kaggle_public,source_notebook,status
+submission_mamay_cot.csv,mamay/cot,0.830,TODO,02,baseline
+submission_mamay_ens_few+fewcot+pot+pot2.csv,mamay/few+fewcot+pot+pot2,0.965,0.96441,03,submitted
+submission_mamay_v3_ens_cot+few+fewcot+pot+pot2+pot3.csv,mamay/cot+few+fewcot+pot+pot2+pot3,0.970,TODO,04,ready/unknown if submitted
+submission_v5_ft-cot+ft-pot3+mamay-few+mamay-fewcot+mamay-pot2.csv,ft/cot+ft/pot3+mamay/few+mamay/fewcot+mamay/pot2,0.978,TODO,08,ready/unknown if submitted

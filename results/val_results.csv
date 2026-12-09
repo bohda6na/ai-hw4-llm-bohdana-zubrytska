@@ -1,0 +1,12 @@
+model,strategy,val_acc,ci95,n_val,source_notebook,note
+mamay,cot,0.830,0.037,400,01/02/03,Ukrainian CoT baseline; greedy
+mamay,few,0.852,0.035,400,02/03,3 examples from train_pool of same skill (statement+steps+answer)
+mamay,fewcot,0.918,0.027,400,03,3 verified self-written solutions from train_pool as examples
+mamay,plan,0.870,0.033,400,03,plan-then-solve
+mamay,pot,0.778,0.041,400,02/03,program-of-thought v1 (bug: tuple from decimal comma; Decimal(float))
+mamay,pot2,0.858,0.034,400,03,pot with fixed prompt/parse
+mamay,pot3,0.920,0.027,400,04,pot2 + answer-the-asked-quantity rule (prompt tuned on val errors)
+mamay,sc,0.912,0.028,400,03,self-consistency 5xCoT T=0.7 majority vote
+ft,cot,0.908,0.028,400,08,LoRA SFT on MamayLM (self-distilled rejection sampling)
+ft,pot3,0.908,0.028,400,08,LoRA SFT model with pot3 prompt
+gemma,*,NOT RUN,,400,,google/gemma-3-4b-it never evaluated -> required by assignment
